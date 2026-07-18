@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FBFEFC;
+    --foreground: #0F172A;
+    --primary: #0F766E;
+    --primary-foreground: #FFFFFF;
+    --accent: #FFF7ED;
+    --accent-foreground: #9A3412;
+    --muted: #F1F5F9;
+    --muted-foreground: #64748B;
+    --card: #FFFFFF;
+    --card-foreground: #0F172A;
+    --border: #DDE7E5;
+    --input: #E7F0EE;
+    --ring: #0F766E;
+  }
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  @apply bg-background text-foreground;
+  overscroll-behavior-y: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

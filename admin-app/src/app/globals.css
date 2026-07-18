@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FFFFFF;
+    --foreground: #0B1B3D;
+    --primary: #1A5336;
+    --primary-foreground: #FFFFFF;
+    --accent: #2E8555;
+    --accent-foreground: #FFFFFF;
+    --muted: #F3F4F6;
+    --muted-foreground: #4B5563;
+    --card: #FFFFFF;
+    --card-foreground: #0B1B3D;
+    --border: #E5E7EB;
+    --input: #E5E7EB;
+    --ring: #1A5336;
+  }
+}
+
+body {
+  @apply bg-background text-foreground;
+  overscroll-behavior-y: none;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
