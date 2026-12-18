@@ -1,5 +1,18 @@
-node_modules
-# Keep environment variables out of version control
+# Local secrets and scratch
 .env
+.env.*
+!.env.example
+.qa_tmp/
+build/
 
-/lib/generated/prisma
+# Signing keys and local data (never commit)
+key.properties
+**/android/key.properties
+*.jks
+*.keystore
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+.dart_tool/
+.claude/settings.local.json

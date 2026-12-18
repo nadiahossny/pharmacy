@@ -1,0 +1,6 @@
+{
+  // Supabase Edge Functions are Deno, not Node: let the Deno extension own them
+  // so the editor stops flagging https:// imports and the Deno global.
+  "deno.enablePaths": ["supabase/functions"],
+  "cmake.sourceDirectory": "D:/projects/pharmacy/admin_flutter/windows"
+}

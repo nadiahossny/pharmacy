@@ -1,0 +1,6 @@
+# Root of the workspace. The real app is admin_flutter/ (it has its own
+# analysis_options.yaml). apms-project/reference-ui is a design reference with
+# no pubspec.yaml, so every import in it is unresolved; keep it out of analysis.
+analyzer:
+  exclude:
+    - apms-project/**

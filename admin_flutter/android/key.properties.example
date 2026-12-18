@@ -1,0 +1,4 @@
+storeFile=C:/owner-keystores/pharmacy-release.jks
+storePassword=REPLACE_LOCALLY_DO_NOT_COMMIT
+keyAlias=pharmacy
+keyPassword=REPLACE_LOCALLY_DO_NOT_COMMIT
